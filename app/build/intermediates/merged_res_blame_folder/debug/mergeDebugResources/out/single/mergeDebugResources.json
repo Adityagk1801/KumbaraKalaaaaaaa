@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.kumbarakala.app-debug-12:/xml_file_paths.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_product_water_pot.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/product_water_pot.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_product_cooking_pot.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/product_cooking_pot.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_button_secondary.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/button_secondary.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_product_cup.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/product_cup.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_product_planter.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/product_planter.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_card_background.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_button_primary.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/button_primary.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_product_diya.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/product_diya.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_gallery_tile.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/gallery_tile.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_product_curd_pot.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/product_curd_pot.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-debug-12:/drawable_input_background.xml.flat",
+        "source": "com.kumbarakala.app-main-14:/drawable/input_background.xml"
+    }
+]

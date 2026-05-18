@@ -1,0 +1,16 @@
+com.kumbarakala.app-profileinstaller-1.3.0-0 C:\Users\chara\.gradle\caches\9.1.0\transforms\556a53537367bf0149fba74800fcc2e0\workspace\transformed\profileinstaller-1.3.0\res
+com.kumbarakala.app-tracing-1.2.0-1 C:\Users\chara\.gradle\caches\9.1.0\transforms\5653107c327f356632efaa54398f68f2\workspace\transformed\tracing-1.2.0\res
+com.kumbarakala.app-lifecycle-runtime-2.6.2-2 C:\Users\chara\.gradle\caches\9.1.0\transforms\83d06e84d8dddd1a96d10186dec705ab\workspace\transformed\lifecycle-runtime-2.6.2\res
+com.kumbarakala.app-annotation-experimental-1.4.1-3 C:\Users\chara\.gradle\caches\9.1.0\transforms\a67d7531ce8ac4b72bedf5e4ffa3765a\workspace\transformed\annotation-experimental-1.4.1\res
+com.kumbarakala.app-startup-runtime-1.1.1-4 C:\Users\chara\.gradle\caches\9.1.0\transforms\a96179964773bed38e89ac75706c9f29\workspace\transformed\startup-runtime-1.1.1\res
+com.kumbarakala.app-core-runtime-2.2.0-5 C:\Users\chara\.gradle\caches\9.1.0\transforms\b91a08fb7066fe0954e9c7f2018af3f3\workspace\transformed\core-runtime-2.2.0\res
+com.kumbarakala.app-core-1.17.0-6 C:\Users\chara\.gradle\caches\9.1.0\transforms\bd0e1715a42afb5129bcaac90ff78cef\workspace\transformed\core-1.17.0\res
+com.kumbarakala.app-core-viewtree-1.0.0-7 C:\Users\chara\.gradle\caches\9.1.0\transforms\bfd29a4098307b7ee37cbd86ddc2ad88\workspace\transformed\core-viewtree-1.0.0\res
+com.kumbarakala.app-core-ktx-1.17.0-8 C:\Users\chara\.gradle\caches\9.1.0\transforms\f0e595cf72fa2f2ff7fefd3c3be81cb5\workspace\transformed\core-ktx-1.17.0\res
+com.kumbarakala.app-pngs-9 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\build\generated\res\pngs\debug
+com.kumbarakala.app-updated_navigation_xml-10 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\build\generated\updated_navigation_xml\debug
+com.kumbarakala.app-packageDebugResources-11 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.kumbarakala.app-packageDebugResources-12 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.kumbarakala.app-debug-13 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.kumbarakala.app-debug-14 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\src\debug\res
+com.kumbarakala.app-main-15 C:\Users\chara\Downloads\Kumbara-kale-main\Kumbara-kale-main\KumbaraKala\22-android-app-development-using-genai\app\src\main\res

@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+color clay_dark
+color rice_paper
+color terracotta
+drawable button_primary
+drawable button_secondary
+drawable card_background
+drawable gallery_tile
+drawable ic_launcher_foreground
+drawable input_background
+drawable product_cooking_pot
+drawable product_cup
+drawable product_curd_pot
+drawable product_diya
+drawable product_planter
+drawable product_water_pot
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style AppTheme
+xml file_paths
